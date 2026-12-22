@@ -19,13 +19,13 @@
     "@earendil-works/pi-ai": "*",
     "@earendil-works/pi-coding-agent": "*",
     "@earendil-works/pi-tui": "*",
-    "@types/node": "^26.6.6",
-    "oxfmt": "^0.77.0",
-    "oxlint": "^1.90.0",
-    "oxlint-tsgolint": "^7.0.2005",
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "picocolors": "^1.1.1",
-    "typescript": "^7.0.2",
-    "ultracite": "8.1.1"
+    "typescript": "^7.1.2",
+    "ultracite": "8.3.2"
   },
   "engines": {
     "node": ">=18"
